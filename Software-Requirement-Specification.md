@@ -213,28 +213,28 @@ These user authentication requirements are designed to ensure that the system ma
 
 
 
-3.2.2. Email Verification
+## 3.2.2. Email Verification
 Email verification is a crucial process in the user authentication and account management system. It ensures the validity of the user's email address and enhances overall security.
-Initial Account Verification:
-•	Upon account creation, the system must automatically send an email to the user's provided email address.
-•	This email should contain a verification link or code that the user must click or enter to activate their account.
-•	The system should provide clear instructions and user guidance in the verification email.
-Verification Link Security:
-•	The verification link must be securely generated and unique to each user.
-•	The link should have an expiration time to ensure security (e.g., 24 hours).
-•	In case of an expired link, users should have the option to request a new verification email.
-User Feedback on Verification Status:
-•	After the user clicks the verification link, the system should confirm the successful verification and direct them to a confirmation page or their user dashboard.
-•	In case of issues or errors in verification, the system must provide clear error messages and guidance on how to resolve the issue.
-Resend Verification Email:
-•	Users should have the option to resend the verification email if needed, accessible through the login interface or account settings.
-Email Change Verification:
-•	If a user changes their email address in account settings, the system must trigger a new verification process for the new email address.
-•	The account’s email-related functionalities should be restricted until the new email address is verified.
-Security Notifications:
-•	The system should notify users of important account activities related to email changes or verification status, enhancing account security and user awareness.
-Integration with Authentication System:
-•	The email verification process should be seamlessly integrated with the overall user authentication system, ensuring a smooth user experience.
+### Initial Account Verification:
+* Upon account creation, the system must automatically send an email to the user's provided email address.
+* This email should contain a verification link or code that the user must click or enter to activate their account.
+* The system should provide clear instructions and user guidance in the verification email.
+### Verification Link Security:
+* The verification link must be securely generated and unique to each user.
+* The link should have an expiration time to ensure security (e.g., 24 hours).
+* In case of an expired link, users should have the option to request a new verification email.
+### User Feedback on Verification Status:
+* After the user clicks the verification link, the system should confirm the successful verification and direct them to a confirmation page or their user dashboard.
+* In case of issues or errors in verification, the system must provide clear error messages and guidance on how to resolve the issue.
+* Resend Verification Email:
+* Users should have the option to resend the verification email if needed, accessible through the login interface or account settings.
+### Email Change Verification:
+* If a user changes their email address in account settings, the system must trigger a new verification process for the new email address.
+* The account’s email-related functionalities should be restricted until the new email address is verified.
+### Security Notifications:
+* The system should notify users of important account activities related to email changes or verification status, enhancing account security and user awareness.
+### Integration with Authentication System:
+* The email verification process should be seamlessly integrated with the overall user authentication system, ensuring a smooth user experience.
 ________________________________________
 These email verification requirements aim to ensure that the system maintains secure and effective user account management, preventing unauthorized access and enhancing overall system integrity.
 
@@ -245,84 +245,84 @@ These email verification requirements aim to ensure that the system maintains se
 
 
 
-3.2.2. Email Verification
-•	Process: Automated email sent upon account registration or email update with a unique, time-sensitive verification link or code.
-•	Security: The verification link must be encrypted and user-specific. It should expire within a reasonable timeframe to ensure security (e.g., 24 hours).
-•	User Interface: Clear instructions in the email, user-friendly interface on the verification landing page, and instant feedback on the success or failure of the verification process.
-•	Resend Option: Users should be able to request a new verification email if the original expires.
-3.2.3. License Management
-•	License Acquisition: Secure and streamlined process for purchasing and renewing licenses, with support for multiple payment methods.
-•	License Administration: User interface for managing licenses, including viewing current status, renewal dates, and options for upgrades or changes.
-•	Integration: Seamless integration with the overall system for real-time license status updates and access control based on license validity.
-3.2.4. Camera Configuration
-•	Setup Wizard: A step-by-step guide to assist users in setting up and configuring their camera or sensor, with automatic detection of connected devices.
-•	Compatibility and Optimization: The system should automatically detect the camera model and suggest optimal settings. A manual override option for advanced users.
-•	Real-Time Preview: An integrated feature that allows users to see what the camera captures in real-time, aiding in adjusting angles and positions for optimal gesture recognition.
-3.2.5. Zone Definition
-•	Customization: Users should be able to define and customize zones within the camera’s field of view where gesture recognition will be active.
-•	Interface: An intuitive interface for drawing or selecting zones, with the ability to save and modify them as needed.
-•	Integration: Close integration with the camera setup to ensure that zones are accurately mapped and responsive to the camera’s positioning.
-3.2.6. Object Counting and Tracking
-•	Object Identification: Ability to identify and count specific objects (e.g., hands, fingers) within the defined zones.
-•	Real-Time Tracking: Continuous tracking of objects in motion, with minimal lag or error.
-•	Data Output: Display and storage of counting and tracking data for user access and analysis.
-3.2.7. Data Processing
-•	Efficiency: Fast and accurate processing of input data from camera feeds, with minimal latency.
-•	Privacy: Ensure all data processing complies with privacy standards and regulations, with secure handling and storage of user data.
-•	Adaptability: Capability to process data from various camera types and in different environmental conditions.
+## 3.2.2. Email Verification
+* Process: Automated email sent upon account registration or email update with a unique, time-sensitive verification link or code.
+* Security: The verification link must be encrypted and user-specific. It should expire within a reasonable timeframe to ensure security (e.g., 24 hours).
+* User Interface: Clear instructions in the email, user-friendly interface on the verification landing page, and instant feedback on the success or failure of the verification process.
+* Resend Option: Users should be able to request a new verification email if the original expires.
+### 3.2.3. License Management
+* License Acquisition: Secure and streamlined process for purchasing and renewing licenses, with support for multiple payment methods.
+* License Administration: User interface for managing licenses, including viewing current status, renewal dates, and options for upgrades or changes.
+* Integration: Seamless integration with the overall system for real-time license status updates and access control based on license validity.
+## 3.2.4. Camera Configuration
+* Setup Wizard: A step-by-step guide to assist users in setting up and configuring their camera or sensor, with automatic detection of connected devices.
+* Compatibility and Optimization: The system should automatically detect the camera model and suggest optimal settings. A manual override option for advanced users.
+* Real-Time Preview: An integrated feature that allows users to see what the camera captures in real-time, aiding in adjusting angles and positions for optimal gesture recognition.
+### 3.2.5. Zone Definition
+* Customization: Users should be able to define and customize zones within the camera’s field of view where gesture recognition will be active.
+* Interface: An intuitive interface for drawing or selecting zones, with the ability to save and modify them as needed.
+* Integration: Close integration with the camera setup to ensure that zones are accurately mapped and responsive to the camera’s positioning.
+### 3.2.6. Object Counting and Tracking
+* Object Identification: Ability to identify and count specific objects (e.g., hands, fingers) within the defined zones.
+* Real-Time Tracking: Continuous tracking of objects in motion, with minimal lag or error.
+* Data Output: Display and storage of counting and tracking data for user access and analysis.
+### 3.2.7. Data Processing
+* Efficiency: Fast and accurate processing of input data from camera feeds, with minimal latency.
+* Privacy: Ensure all data processing complies with privacy standards and regulations, with secure handling and storage of user data.
+* Adaptability: Capability to process data from various camera types and in different environmental conditions.
 
-3.2.8. Statistical Visualization
-•	Dashboard: A comprehensive dashboard displaying key statistics and trends in a user-friendly format.
-•	Customization: Allow users to customize the data they wish to see and the format of visualization (graphs, charts, etc.).
-•	Historical Data: Access to historical data for comparison and analysis over time.
-3.2.9. User Password Reset
-•	Secure Process: A secure, user-friendly process for password resetting, including identity verification steps.
-•	Email Link/Code: Sending a password reset link or code to the user’s registered email.
-•	Feedback: Clear instructions and feedback during the password reset process, with user support options for troubleshooting.
-3.2.10. Error Handling and Logging
-•	Error Detection: Prompt detection and handling of system errors to minimize user impact.
-•	Logging: Comprehensive logging of errors for system diagnosis and improvement.
-•	User Notifications: Clear and informative error messages to users, with guidance on resolution or alternative actions.
+### 3.2.8. Statistical Visualization
+* Dashboard: A comprehensive dashboard displaying key statistics and trends in a user-friendly format.
+* Customization: Allow users to customize the data they wish to see and the format of visualization (graphs, charts, etc.).
+* Historical Data: Access to historical data for comparison and analysis over time.
+### 3.2.9. User Password Reset
+* Secure Process: A secure, user-friendly process for password resetting, including identity verification steps.
+* Email Link/Code: Sending a password reset link or code to the user’s registered email.
+* Feedback: Clear instructions and feedback during the password reset process, with user support options for troubleshooting.
+### 3.2.10. Error Handling and Logging
+* Error Detection: Prompt detection and handling of system errors to minimize user impact.
+* Logging: Comprehensive logging of errors for system diagnosis and improvement.
+* User Notifications: Clear and informative error messages to users, with guidance on resolution or alternative actions.
 ________________________________________
-3.3. Detailed Description of Non-Functional Requirements
-3.3.1. Security
-•	Encryption: Strong encryption of user data, both in transit and at rest.
-•	Regular Audits: Frequent security audits to identify and address vulnerabilities.
-•	User Authentication: Robust user authentication mechanisms to prevent unauthorized access.
-3.3.2. Performance
-•	Speed: High processing speed to handle real-time data with minimal lag.
-•	Resource Management: Efficient use of computational resources to optimize performance.
-•	Scalability: Ability to scale resources in response to varying loads.
-3.3.3. Fault Tolerance
-•	Redundancy: Implementation of redundancy in critical system components to prevent total system failure.
-•	Recovery Mechanisms: Quick recovery processes for system errors or failures.
-•	Continuity: Ensuring system continuity and availability during fault conditions.
-3.3.4. Maintainability
-•	Code Quality: Well-documented, clean, and modular code to facilitate easy maintenance and updates.
-•	Update Mechanism: Streamlined process for deploying system updates and patches.
-•	Support Infrastructure: Adequate support infrastructure for system maintenance and troubleshooting.
-3.3.5. Internationalization and Localization
-•	Language Support: Support for multiple languages in the user interface.
-•	Cultural Adaptability: Adaptation to regional differences in terms of data formats, time zones, etc.
-•	Locale Customization: Allowing users to set and change their locale settings.
-3.3.6. Server System Capacity
-•	Load Handling: Adequate server capacity to handle peak loads and data processing demands.
-•	Expandability: Capability to expand server resources in line with user growth and data volume.
-•	Monitoring: Continuous monitoring of server performance and capacity.
-3.3.7. Connection
-•	Stability: Consistent and stable network connections.
-•	Diverse Connectivity Support: Compatibility with various network types and speeds.
-•	Graceful Degradation: Capability to maintain essential functions during connectivity issues.
-3.3.8. Usability
-•	User-Centric Design: Interface designed for ease of use, with intuitive navigation and clear instructions.
-•	Accessibility: Inclusion of features for users with disabilities.
-•	Consistency: Uniform user experience across different platforms and devices.
-3.3.9. Documentation
-•	Comprehensiveness: Detailed and clear documentation covering all aspects of the system.
-•	Accessibility: Easy access to documentation, formatted for clarity and comprehension.
-•	Up-to-Date: Regularly updated documentation to reflect the current state of the system.
-3.3.10. Data Accuracy
-•	Validation: Mechanisms in place for validating input data for accuracy.
-•	Error Checking: Processes for regularly checking and correcting data errors.
-•	Continuous Improvement: Ongoing efforts to improve the accuracy of data processing and output.
+## 3.3. Detailed Description of Non-Functional Requirements
+### 3.3.1. Security
+* Encryption: Strong encryption of user data, both in transit and at rest.
+* Regular Audits: Frequent security audits to identify and address vulnerabilities.
+* User Authentication: Robust user authentication mechanisms to prevent unauthorized access.
+### 3.3.2. Performance
+* Speed: High processing speed to handle real-time data with minimal lag.
+*  Resource Management: Efficient use of computational resources to optimize performance.
+* Scalability: Ability to scale resources in response to varying loads.
+### 3.3.3. Fault Tolerance
+* Redundancy: Implementation of redundancy in critical system components to prevent total system failure.
+* Recovery Mechanisms: Quick recovery processes for system errors or failures.
+* Continuity: Ensuring system continuity and availability during fault conditions.
+### 3.3.4. Maintainability
+* Code Quality: Well-documented, clean, and modular code to facilitate easy maintenance and updates.
+* Update Mechanism: Streamlined process for deploying system updates and patches.
+* Support Infrastructure: Adequate support infrastructure for system maintenance and troubleshooting.
+### 3.3.5. Internationalization and Localization
+* Language Support: Support for multiple languages in the user interface.
+* Cultural Adaptability: Adaptation to regional differences in terms of data formats, time zones, etc.
+* Locale Customization: Allowing users to set and change their locale settings.
+### 3.3.6. Server System Capacity
+* Load Handling: Adequate server capacity to handle peak loads and data processing demands.
+* Expandability: Capability to expand server resources in line with user growth and data volume.
+* Monitoring: Continuous monitoring of server performance and capacity.
+### 3.3.7. Connection
+* Stability: Consistent and stable network connections.
+* Diverse Connectivity Support: Compatibility with various network types and speeds.
+* Graceful Degradation: Capability to maintain essential functions during connectivity issues.
+### 3.3.8. Usability
+* User-Centric Design: Interface designed for ease of use, with intuitive navigation and clear instructions.
+* Accessibility: Inclusion of features for users with disabilities.
+* Consistency: Uniform user experience across different platforms and devices.
+### 3.3.9. Documentation
+* Comprehensiveness: Detailed and clear documentation covering all aspects of the system.
+* Accessibility: Easy access to documentation, formatted for clarity and comprehension.
+* Up-to-Date: Regularly updated documentation to reflect the current state of the system.
+### 3.3.10. Data Accuracy
+* Validation: Mechanisms in place for validating input data for accuracy.
+* Error Checking: Processes for regularly checking and correcting data errors.
+* Continuous Improvement: Ongoing efforts to improve the accuracy of data processing and output.
 
