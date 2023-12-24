@@ -31,9 +31,9 @@ Comprehensive testing will be conducted to ensure the accuracy and reliability o
 ### 7.	Accessibility and Inclusivity: 
 Emphasis will be placed on making the system as accessible and inclusive as possible, considering diverse user needs and scenarios where the system could be employed.
 ### Out of Scope:
-•	The project will not focus on developing new hardware; instead, it will utilize existing camera or sensor technologies for hand tracking.
-•	The initial version of the project may not support all sign languages globally but might focus on a specific sign language (e.g., American Sign Language) before expanding to others.
-•	While aiming to be as accurate as possible, the system may not cover the entire spectrum of nuances, dialects, or idiosyncrasies found in sign language initially.
+* The project will not focus on developing new hardware; instead, it will utilize existing camera or sensor technologies for hand tracking.
+* The initial version of the project may not support all sign languages globally but might focus on a specific sign language (e.g., American Sign Language) before expanding to others.
+* While aiming to be as accurate as possible, the system may not cover the entire spectrum of nuances, dialects, or idiosyncrasies found in sign language initially.
 
 #  2.	General Description
 
