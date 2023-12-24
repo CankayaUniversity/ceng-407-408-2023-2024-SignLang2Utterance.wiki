@@ -32,4 +32,4 @@ Ultimately, the project aspires to create a world where communication barriers f
 
 ## Advisor
 
-Hayri Sever
+[Prof. Dr. Hayri SEVER](https://www.cankaya.edu.tr/akademik_birimler/cv/Prof.Dr.HayriSEVER.html)
