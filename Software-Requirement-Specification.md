@@ -53,19 +53,6 @@ Developers and Researchers | This group includes the technical professionals inv
 
 <!--EndFragment-->
 
-### 1.	Deaf or Hard of Hearing Individuals:
-o	These users primarily rely on sign language as their mode of communication. They may range from those who were born deaf to those who have experienced hearing loss later in life. The system aims to empower them by facilitating seamless communication with non-sign language users and enhancing their participation in various social, educational, and professional contexts.
-### 2.	Non-Sign Language Users:
-o	This group includes individuals who interact with deaf or hard of hearing individuals but do not know sign language. They might be family members, friends, colleagues, or service providers. The system is designed to assist them in understanding and communicating effectively with sign language users, thereby promoting inclusive interactions.
-### 3.	Educational and Professional Institutions:
-o	Schools, universities, workplaces, and other organizations seeking to create inclusive environments for deaf or hard of hearing individuals fall into this category. These institutions would use the system to facilitate communication, learning, and professional activities, making their spaces more accessible and accommodating.
-### 4.	Accessibility and Inclusion Advocates:
-o	These are individuals or organizations actively working to promote accessibility and inclusion for people with disabilities. They are key in advocating for the adoption of such technologies and may provide valuable feedback on the system’s design and functionality to ensure it meets diverse needs.
-### 5.	Developers and Researchers:
-o	This group includes the technical professionals involved in developing, testing, and refining the system. They require a thorough understanding of both the technological aspects and the user needs. Researchers in this field may also use the system as a study tool to explore further advancements in accessibility technology.
-	
-
-
  ## 2.3. Overview of Functional Requirements
 The functional requirements of the "Sign Language to Speech" project outline the essential functionalities the system must perform to meet the needs of its users effectively. These requirements define what the system should do, encompassing user interface design, gesture recognition, speech synthesis, and system integration.
 ### 2.3.1. Designing User Interfaces:
