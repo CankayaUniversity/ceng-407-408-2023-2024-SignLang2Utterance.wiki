@@ -53,7 +53,7 @@ o	This group includes the technical professionals involved in developing, testin
 
  ## 2.3. Overview of Functional Requirements
 The functional requirements of the "Sign Language to Speech" project outline the essential functionalities the system must perform to meet the needs of its users effectively. These requirements define what the system should do, encompassing user interface design, gesture recognition, speech synthesis, and system integration.
-2.3.1. Designing User Interfaces:
+### 2.3.1. Designing User Interfaces:
 The user interface (UI) design is a critical aspect of the project, as it directly affects user experience and accessibility:
 
 Intuitive Layout: The UI should be straightforward and easy to navigate for all user groups, including those with limited technological proficiency.
@@ -62,7 +62,7 @@ Multi-Language Support: Initially focusing on American Sign Language (ASL) and E
 Responsive Design: The interface should be responsive and compatible across various devices, including smartphones, tablets, and computers.
 Real-Time Feedback: Incorporate real-time visual feedback for sign language recognition to assist users in adjusting their gestures for more accurate recognition.
 
-2.3.2. Gesture Recognition and Translation:
+###  2.3.2. Gesture Recognition and Translation:
 This section covers the core functionality of translating sign language to spoken language:
 Accurate Gesture Recognition: Implement advanced algorithms using libraries like OpenPose and MediaPipe for precise detection and interpretation of sign language gestures.
 Machine Learning Integration: Utilize machine learning models, trained with datasets like Sign Language MNIST, to improve recognition accuracy over time.
@@ -70,20 +70,20 @@ Speech Synthesis: Integrate a text-to-speech system, such as DeepSpeech, to conv
 Continuous Learning: The system should have the capability to update its recognition model with new data to accommodate evolving sign language usage and individual user nuances.
 User Feedback Mechanism: Include a feature for users to provide feedback on recognition accuracy and system usability, aiding in continuous improvement.
 
-2.4. General Constraints and Assumptions
+## 2.4. General Constraints and Assumptions
 This section outlines the limitations and underlying assumptions that impact the development and deployment of the "Sign Language to Speech" project.
-2.4.1. Constraints:
-•	Hardware Limitations: The system's performance is dependent on the quality and capabilities of the camera or sensors used for gesture recognition. Limitations in hardware can affect the accuracy of gesture recognition.
-•	Computational Resources: Real-time processing of sign language gestures into speech requires significant computational power. The system's effectiveness may be constrained by the processing capabilities of the user's device.
-•	Language and Gesture Variability: Initially, the system will focus on American Sign Language (ASL), which may not cover the nuances and variations present in other sign languages.
-•	Data Privacy: Ensuring the privacy and security of users' data, especially when processing potentially sensitive information, is a significant constraint that requires adherence to strict data protection regulations.
-•	Budget and Time: The development of the system is subject to budgetary and time constraints, which might limit the scope of initial releases.
-2.4.2. Assumptions:
-•	User Familiarity with Technology: It is assumed that users have a basic understanding of how to operate smart devices and interact with modern user interfaces.
-•	Stable Internet Connection: The system may require a stable internet connection for some functionalities, such as software updates or cloud-based processing.
-•	Consistent Sign Language Usage: The system assumes that users will use standardized ASL gestures. Variations or personal adaptations in sign language might not be accurately recognized.
-•	Availability of Training Data: The development of accurate gesture recognition algorithms assumes the availability of a comprehensive and diverse dataset for training machine learning models.
-•	User Feedback and Adaptation: It is assumed that users will provide feedback on the system's performance, which is crucial for continuous improvement and adaptation of the technology.
+### 2.4.1. Constraints:
+* Hardware Limitations: The system's performance is dependent on the quality and capabilities of the camera or sensors used for gesture recognition. Limitations in hardware can affect the accuracy of gesture recognition.
+* Computational Resources: Real-time processing of sign language gestures into speech requires significant computational power. The system's effectiveness may be constrained by the processing capabilities of the user's device.
+* Language and Gesture Variability: Initially, the system will focus on American Sign Language (ASL), which may not cover the nuances and variations present in other sign languages.
+* Data Privacy: Ensuring the privacy and security of users' data, especially when processing potentially sensitive information, is a significant constraint that requires adherence to strict data protection regulations.
+* Budget and Time: The development of the system is subject to budgetary and time constraints, which might limit the scope of initial releases.
+### 2.4.2. Assumptions:
+* User Familiarity with Technology: It is assumed that users have a basic understanding of how to operate smart devices and interact with modern user interfaces.
+* Stable Internet Connection: The system may require a stable internet connection for some functionalities, such as software updates or cloud-based processing.
+* Consistent Sign Language Usage: The system assumes that users will use standardized ASL gestures. Variations or personal adaptations in sign language might not be accurately recognized.
+* Availability of Training Data: The development of accurate gesture recognition algorithms assumes the availability of a comprehensive and diverse dataset for training machine learning models.
+* User Feedback and Adaptation: It is assumed that users will provide feedback on the system's performance, which is crucial for continuous improvement and adaptation of the technology.
 
 
 
