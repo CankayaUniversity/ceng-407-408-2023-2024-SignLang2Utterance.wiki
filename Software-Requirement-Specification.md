@@ -401,7 +401,7 @@ Precondition |  Admin is authenticated and has access to the admin panel.
 Scenario | 1. Admin logs in. 2. Selects "Manage Users". 3. Updates user roles or deactivates accounts.
 Postcondition | User accounts are managed according to admin actions.
 Exceptions |   Admin panel is down, unauthorized access attempt, database error.
-Related Use Cases |  UC-01 (User Registration and Login)
+Related Use Cases |  Use Case 1(User Registration and Login)
  
 <!--EndFragment-->
 
