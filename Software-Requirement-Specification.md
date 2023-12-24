@@ -4,30 +4,40 @@
 The primary purpose of the "Sign Language to Speech" project is to develop an innovative and inclusive communication system that translates sign language gestures into spoken language. This initiative aims to bridge the communication gap between individuals who are deaf or hard of hearing and those who do not understand sign language. By leveraging advanced computer vision and machine learning techniques, the project seeks to:
 ### 1.	Enable Effective Communication: 
 Provide a real-time translation solution that allows seamless interaction between sign language users and the general public, fostering inclusivity in various social, educational, and professional settings.
-### 2.	Empower Individuals with Hearing Impairments: Enhance the independence and social engagement of deaf and hard-of-hearing individuals by facilitating their communication with a wider audience, beyond those familiar with sign language.
-### 3.	Innovate Accessibility Technologies: Push the boundaries of accessibility technology by developing a sophisticated system that accurately recognizes, interprets, and translates sign language gestures through a combination of gesture recognition, hand tracking, and speech synthesis techniques.
-### 4.	Create a User-Friendly Interface: Ensure that the technology is accessible and easy to use for all, including those with hearing impairments, by designing an intuitive user interface that simplifies interaction with the system.
+### 2.	Empower Individuals with Hearing Impairments: 
+Enhance the independence and social engagement of deaf and hard-of-hearing individuals by facilitating their communication with a wider audience, beyond those familiar with sign language.
+### 3.	Innovate Accessibility Technologies: 
+Push the boundaries of accessibility technology by developing a sophisticated system that accurately recognizes, interprets, and translates sign language gestures through a combination of gesture recognition, hand tracking, and speech synthesis techniques.
+### 4.	Create a User-Friendly Interface: 
+Ensure that the technology is accessible and easy to use for all, including those with hearing impairments, by designing an intuitive user interface that simplifies interaction with the system.
 Ultimately, the project aspires to create a world where communication barriers for individuals with hearing impairments are significantly reduced, promoting greater inclusion, understanding, and equality in everyday interactions.
 
 
 ## 1.2	Scope
 
 The "Sign Language to Speech" project encompasses the development of an advanced system that translates sign language gestures into spoken language. This project is defined by several key components and boundaries:
-1.	Gesture Recognition: The project will focus on developing a robust algorithm capable of recognizing and classifying a wide range of sign language gestures. This will involve the use of machine learning techniques and the creation or utilization of a comprehensive dataset of sign language gestures.
-2.	Hand Tracking: The system will include sophisticated hand tracking capabilities, utilizing computer vision technologies to accurately capture and interpret the hand movements and gestures of the user.
-3.	Speech Synthesis: The project will integrate a text-to-speech (TTS) system to convert the recognized sign language gestures into spoken language. This aspect will focus on generating clear and natural-sounding speech that accurately conveys the intended messages.
-4.	User Interface Development: A significant part of the project will involve designing and implementing a user-friendly interface. This interface should be accessible and intuitive, catering to the needs of both individuals who are deaf or hard of hearing and those unfamiliar with sign language.
-5.	Technology Integration: The project will integrate these components into a cohesive system, ensuring seamless interaction between the gesture recognition, hand tracking, and speech synthesis functionalities.
-6.	Testing and Validation: Comprehensive testing will be conducted to ensure the accuracy and reliability of the system. This includes validation of gesture recognition accuracy, speech clarity, and overall user experience.
-7.	Accessibility and Inclusivity: Emphasis will be placed on making the system as accessible and inclusive as possible, considering diverse user needs and scenarios where the system could be employed.
-Out of Scope:
+### 1.	Gesture Recognition: 
+The project will focus on developing a robust algorithm capable of recognizing and classifying a wide range of sign language gestures. This will involve the use of machine learning techniques and the creation or utilization of a comprehensive dataset of sign language gestures.
+### 2.	Hand Tracking: 
+The system will include sophisticated hand tracking capabilities, utilizing computer vision technologies to accurately capture and interpret the hand movements and gestures of the user.
+### 3.	Speech Synthesis: 
+The project will integrate a text-to-speech (TTS) system to convert the recognized sign language gestures into spoken language. This aspect will focus on generating clear and natural-sounding speech that accurately conveys the intended messages.
+### 4.	User Interface Development: 
+A significant part of the project will involve designing and implementing a user-friendly interface. This interface should be accessible and intuitive, catering to the needs of both individuals who are deaf or hard of hearing and those unfamiliar with sign language.
+### 5.	Technology Integration: 
+The project will integrate these components into a cohesive system, ensuring seamless interaction between the gesture recognition, hand tracking, and speech synthesis functionalities.
+### 6.	Testing and Validation: 
+Comprehensive testing will be conducted to ensure the accuracy and reliability of the system. This includes validation of gesture recognition accuracy, speech clarity, and overall user experience.
+### 7.	Accessibility and Inclusivity: 
+Emphasis will be placed on making the system as accessible and inclusive as possible, considering diverse user needs and scenarios where the system could be employed.
+### Out of Scope:
 •	The project will not focus on developing new hardware; instead, it will utilize existing camera or sensor technologies for hand tracking.
 •	The initial version of the project may not support all sign languages globally but might focus on a specific sign language (e.g., American Sign Language) before expanding to others.
 •	While aiming to be as accurate as possible, the system may not cover the entire spectrum of nuances, dialects, or idiosyncrasies found in sign language initially.
 
-2.	General Description
+#  2.	General Description
 
-2.1 Glossary 
+## 2.1 Glossary 
 1.	Deaf or Hard of Hearing Individuals:
 o	These users primarily rely on sign language as their mode of communication. They may range from those who were born deaf to those who have experienced hearing loss later in life. The system aims to empower them by facilitating seamless communication with non-sign language users and enhancing their participation in various social, educational, and professional contexts.
 2.	Non-Sign Language Users:
