@@ -328,3 +328,14 @@ ________________________________________
 * Error Checking: Processes for regularly checking and correcting data errors.
 * Continuous Improvement: Ongoing efforts to improve the accuracy of data processing and output.
 
+# 4. Use Cases
+
+### Login Interface
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/88e54ee2-53b1-4ad1-b3fc-287f1f1ee0f3)
+
+### Sign Language to Speech System
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/345c2f13-9680-4029-8d82-6b353b23c3b6)
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/1bd80210-3b71-4f16-844d-0ef784d20470)
+
