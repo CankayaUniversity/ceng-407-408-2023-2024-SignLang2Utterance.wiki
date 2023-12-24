@@ -345,14 +345,15 @@ ________________________________________
 
 Field | Description
 -- | --
- Use Case Numver  | 1
-Use Case Name
- | Sign Language to Speech Translation
+ Use Case Numver  | Use Case 1
+Use Case Name | Sign Language to Speech Translation
 Actor  | Deaf Individual, System
-Educational and Professional Institutions | o	Schools, universities, workplaces, and other organizations seeking to create inclusive environments for deaf or hard of hearing individuals fall into this category. These institutions would use the system to facilitate communication, learning, and professional activities, making their spaces more accessible and accommodating.
-Accessibility and Inclusion Advocates | These are individuals or organizations actively working to promote accessibility and inclusion for people with disabilities. They are key in advocating for the adoption of such technologies and may provide valuable feedback on the system’s design and functionality to ensure it meets diverse needs.
-Developers and Researchers | This group includes the technical professionals involved in developing, testing, and refining the system. They require a thorough understanding of both the technological aspects and the user needs. Researchers in this field may also use the system as a study tool to explore further advancements in accessibility technology.
-
-
+Description | Deaf individual uses the app to communicate with listeners via translated speech.
+Precondition | App is operational, camera is functioning, and the system is ready to interpret sign language.
+Scenario | 1. Deaf individual opens the app. 2. Points camera to hands. 3. Signs in sign language. 4. App converts signs to text, then to speech.
+Postcondition | Listeners understand the translated speech from the sign language.
+Exceptions |  Camera malfunction, incorrect gesture recognition, system translation error.
+Related Use Cases | Use Case 2
+ 
 <!--EndFragment-->
 
