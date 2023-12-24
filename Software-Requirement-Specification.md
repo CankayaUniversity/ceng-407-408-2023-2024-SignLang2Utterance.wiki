@@ -372,3 +372,37 @@ Exceptions |  Feedback feature is unavailable, submission error.
 Related Use Cases | Use Case 1
  
 <!--EndFragment-->
+
+<!--StartFragment-->
+
+Field | Description
+-- | --
+ Use Case Number  | Use Case 3
+Use Case Name | Resetting Password
+Actor  | Application User, System
+Description | User resets a forgotten password to regain access to the account.
+Precondition |  User has an existing account and has forgotten the password.
+Scenario | 1. Selects "Forgot Password". 2. Enters email for reset link. 3. Resets password via email link.
+Postcondition | User's password is reset, and access to the account is restored.
+Exceptions |  Invalid email address, reset link not sent, user unable to access email.
+Related Use Cases | Use Case 1
+ 
+<!--EndFragment-->
+
+<!--StartFragment-->
+
+Field | Description
+-- | --
+ Use Case Number  | Use Case 4
+Use Case Name | Admin User Management
+Actor  | Admin, System
+Description | Admin manages user accounts, including updates and deletions.
+Precondition |  Admin is authenticated and has access to the admin panel.
+Scenario | 1. Admin logs in. 2. Selects "Manage Users". 3. Updates user roles or deactivates accounts.
+Postcondition | User accounts are managed according to admin actions.
+Exceptions |   Admin panel is down, unauthorized access attempt, database error.
+Related Use Cases |  UC-01 (User Registration and Login)
+ 
+<!--EndFragment-->
+
+
