@@ -23,3 +23,35 @@ The integration of sign language into speech technology has significant potentia
 
 ### 2.6 Advanced Algorithms: YOLO and Beyond
 The YOLO algorithm, known for its real-time object detection capabilities, has been identified as a promising tool for sign language recognition. It offers rapid and efficient gesture detection by processing images in a single evaluation. Comparative studies with other algorithms such as RNNs and CNNs highlight YOLO's advantages in speed and efficiency, although challenges remain in integrating it effectively with other system components for optimal performance.
+
+# 3. General Description
+## 3.1 Interface Requirements
+The success of the "Sign Language to Speech" system largely hinges on its user interface, which must be intuitive, accessible, and capable of handling various interactions efficiently. Research has highlighted the need for interfaces to be designed with the consideration of users who may have limited experience with technology. Key features include clear visual cues, responsive design adaptable to various devices, and accessibility options like voice feedback and adjustable text sizes.
+
+## 3.2 Detailed Description of Functional Requirements
+Gesture Recognition Accuracy
+For the system to be effective, it must accurately recognize a wide range of sign language gestures. Studies emphasize the importance of incorporating advanced machine learning algorithms to continually improve gesture recognition accuracy. The system must also adapt to individual variations in sign language usage.
+
+### Real-time Translation
+The capability to translate sign language into spoken language instantaneously is critical. The system should implement efficient algorithms to ensure quick processing of data from gesture recognition to speech output, aiming for minimal delay.
+
+### Multi-Modal Input Integration
+Integrating various input modalities, including hand gestures, facial expressions, and body language, is essential for enhancing translation accuracy. The use of advanced computer vision technologies to capture and interpret these multi-modal inputs is a significant focus in current research.
+
+### User Interface and Accessibility
+Developing an intuitive and easy-to-navigate user interface is crucial. Inclusion of accessibility features, such as text-to-speech, high-contrast visuals, and voice commands, ensures the system's usability across a diverse user base.
+
+### Privacy and Data Security
+Ensuring user data privacy and security throughout the system is paramount. This involves adherence to data protection laws and regulations and implementing secure data handling and storage practices.
+
+### Cross-Lingual Capabilities
+Expanding the system to support multiple sign and spoken languages increases its utility and reach. Current studies are exploring ways to incorporate support for various sign languages and spoken language outputs.
+
+### Customization and Personalization
+Allowing users to customize settings according to their preferences is vital for user satisfaction and effectiveness. The system should be adaptable to different user signing styles and speech output preferences.
+
+### System Feedback and Correction
+Incorporating a feature for real-time feedback on sign language gesture formation is essential for user learning and improvement. The system should also include mechanisms for users to correct and refine their signing skills.
+
+### Integration with External Services
+The system's ability to integrate with external services and platforms can significantly enhance its functionalities. This includes potential applications like live captioning and extended language support.
