@@ -345,7 +345,7 @@ ________________________________________
 
 Field | Description
 -- | --
- Use Case Numver  | Use Case 1
+ Use Case Number  | Use Case 1
 Use Case Name | Sign Language to Speech Translation
 Actor  | Deaf Individual, System
 Description | Deaf individual uses the app to communicate with listeners via translated speech.
@@ -357,3 +357,18 @@ Related Use Cases | Use Case 2
  
 <!--EndFragment-->
 
+<!--StartFragment-->
+
+Field | Description
+-- | --
+ Use Case Number  | Use Case 2
+Use Case Name | User Feedback Submission
+Actor  | Application User, System
+Description | User submits feedback on the app's functionality and performance.
+Precondition | User has used the translation feature and is logged into the app.
+Scenario | 1. User navigates to feedback. 2. Enters feedback on translation accuracy. 3. Submits feedback.
+Postcondition | Feedback is recorded and available for system improvement.
+Exceptions |  Feedback feature is unavailable, submission error.
+Related Use Cases | Use Case 1
+ 
+<!--EndFragment-->
