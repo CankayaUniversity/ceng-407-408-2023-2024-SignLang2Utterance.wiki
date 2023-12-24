@@ -103,3 +103,12 @@ Based on the insights gleaned from this review, several recommendations can be m
 
 The "Sign Language to Speech" project holds immense potential for the future, not only in technological advancement but also in its social impact. Future directions should include the exploration of more sophisticated algorithms, the development of hardware optimized for sign language recognition, and the creation of more inclusive and widespread access to this technology. Continued collaboration between technologists, researchers, and the deaf and hard-of-hearing community will be essential in driving these advancements forward.
 
+# 6. References
+
+[American Sign Language Detection using YOLOv5 and YOLOv8](https://www.researchsquare.com/article/rs-3126918/v1)
+
+[World Health Organization. (2023, February 27) Deafness and hearing loss. Retreived from:](World Health Organization. (2023, February 27) Deafness and hearing loss. Retreived from:)
+
+[Vedak, Omkar, et al. "Sign language interpreter using image processing and machine learning."](International Research Journal of Engineering and Technology (IRJET) (2019).)
+
+Wang et al., "Hear Sign Language: A Real-Time End-to-End Sign Language Recognition System," in IEEE Transactions on Mobile Computing, vol. 21, no. 7, pp. 2398-2410, 1 July 2022, doi: 10.1109/TMC.2020.3038303.
