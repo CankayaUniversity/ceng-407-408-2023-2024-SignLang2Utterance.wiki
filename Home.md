@@ -20,6 +20,8 @@ Ultimately, the project aspires to create a world where communication barriers f
 
 [SRS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/Software-Requirement-Specification)
 
+[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/Literature-Review)
+
 ## Team Members
 
 | Team Members | Student Numbers |
