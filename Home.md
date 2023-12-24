@@ -20,4 +20,12 @@ Ultimately, the project aspires to create a world where communication barriers f
 
 ## Team Members
 
+| Team Members | Student Numbers |
+| ------------ | ---- |
+| Ethem Ali Ayral       | 201911013    |
+| Doğukan Kaska    | 201911203    |
+| Bora Çınar     | 201911021     |
+| Bartu Aslan   | 202011008    |    
+| Ali Alper Yaman   | 201911070 |  
+
 ## Advisor
