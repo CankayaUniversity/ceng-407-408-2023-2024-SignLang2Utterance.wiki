@@ -105,103 +105,102 @@ This section outlines the limitations and underlying assumptions that impact the
 
 
 ________________________________________
-3.1 Interface Requirements
+## 3.1 Interface Requirements
 This section defines the user interface requirements for the "Sign Language to Speech" system. These requirements are crucial for ensuring the system is user-friendly, accessible, and efficient.
-Account Creation:
-•	An intuitive process for users to create new accounts.
-•	Accessibility features integrated into the account creation process.
-•	Secure handling of personal data and compliance with privacy standards.
-•	User verification mechanisms for account security.
-License Procurement:
-•	A seamless interface for acquiring or renewing software licenses.
-•	Integration with secure payment systems for license transactions.
-•	Tools for users to manage, view, and update their license information.
-Camera Setup:
-•	A guided setup for camera or sensor configuration.
-•	Compatibility checks with the user’s camera or sensor devices.
-•	Real-time preview feature during camera setup for optimal positioning.
-Statistics Access:
-•	A dashboard for users to view statistics related to their system use.
-•	Customizable report generation based on user activity and system interaction.
-•	Adherence to data privacy laws and user control over data sharing.
+### Account Creation:
+* An intuitive process for users to create new accounts.
+* Accessibility features integrated into the account creation process.
+* Secure handling of personal data and compliance with privacy standards.
+* User verification mechanisms for account security.
+### License Procurement:
+* A seamless interface for acquiring or renewing software licenses.
+* Integration with secure payment systems for license transactions.
+* Tools for users to manage, view, and update their license information.
+### Camera Setup:
+* A guided setup for camera or sensor configuration.
+* Compatibility checks with the user’s camera or sensor devices.
+* Real-time preview feature during camera setup for optimal positioning.
+### Statistics Access:
+* A dashboard for users to view statistics related to their system use.
+* Customizable report generation based on user activity and system interaction.
+* Adherence to data privacy laws and user control over data sharing.
 
-
-3.2. Detailed Description of Functional Requirements
+## 3.2. Detailed Description of Functional Requirements
 
 This section provides an in-depth look at the functional requirements of the "Sign Language to Speech" system, detailing the essential functionalities that the system must possess to meet user needs and project objectives.
 
-Gesture Recognition Accuracy:
+### Gesture Recognition Accuracy:
 
 The system must accurately recognize a wide range of sign language gestures.
 Incorporation of advanced machine learning algorithms for continuous improvement in gesture recognition.
 Capability to adapt to individual variations in sign language use.
 
-                   Real-time Translation:
+### Real-time Translation:
 
 Ability to translate sign language into spoken language in real-time with minimal latency.
 Implementation of efficient algorithms to ensure quick processing of data from gesture recognition to speech output.
 
-Multi-Modal Input Integration:
+### Multi-Modal Input Integration:
 
 Integration of various input modalities, including hand gestures, facial expressions, and body language, to enhance translation accuracy.
 Use of advanced computer vision technologies to capture and interpret these multi-modal inputs.
 
-User Interface and Accessibility:
+### User Interface and Accessibility:
 
 Development of an intuitive and easy-to-navigate user interface.
 Inclusion of accessibility features such as text-to-speech, high-contrast visuals, and voice commands.
 Responsiveness across multiple device types and screen sizes.
 
-Privacy and Data Security:
+### Privacy and Data Security:
 
 Ensuring user data privacy and security throughout the system.
 Compliance with relevant data protection laws and regulations.
 Secure handling and storage of user data, with transparency in data usage.
 
-Cross-Lingual Capabilities:
+### Cross-Lingual Capabilities:
 
 Ability to translate between different sign languages, enhancing the system’s utility across various linguistic groups.
 Inclusion of support for multiple spoken languages in the speech output.
 
-Customization and Personalization:
+### Customization and Personalization:
 
 Features allowing users to personalize settings according to their preferences and needs.
 Adaptability to different user signing styles and preferences for speech output.
 
-System Feedback and Correction:
+### System Feedback and Correction:
 
 Provision for real-time feedback to users on their sign language gesture formation.
 Mechanisms for users to correct and improve their signing skills through interactive guidance.
 
-Integration with External Services:
+### Integration with External Services:
 
 Capability to integrate with external services and platforms for enhanced functionalities, such as live captioning or extended language support.
 APIs for third-party integrations and collaborations.
-3.2.1. User Authentication
+## 3.2.1. User Authentication
 User authentication is a critical component of the system, ensuring that access is secure and personalized. Here are the detailed functional requirements for this feature:
-Secure Login Process:
-•	The system must provide a secure login mechanism for users to access their accounts.
-•	Implementation of strong encryption for user credentials during transmission and storage.
-•	Option for two-factor authentication (2FA) to enhance security.
-Password Management:
-•	Users should be able to easily create, reset, and recover passwords.
-•	Password strength requirements to ensure the creation of robust passwords.
-•	Mechanisms for notifying users of unusual login activities or security breaches.
-Biometric Authentication (Optional):
-•	If feasible, integration of biometric authentication options such as fingerprint scanning or facial recognition for quick and secure access.
-•	Ensuring that biometric data, if used, is stored and processed with high security and privacy standards.
-Session Management:
-•	Automatic logout after periods of inactivity for security purposes.
-•	User sessions should be securely managed to prevent unauthorized access during active sessions.
-User Account Verification:
-•	Email or phone verification for new accounts to confirm the identity of the user.
-•	Regular prompts for users to update or verify their account details.
-Privacy Settings:
-•	Users must have control over their privacy settings, allowing them to manage what information is visible to others or used by the system.
-•	Clear and accessible privacy policy and user agreement.
-Access Control:
-•	Differentiation of user roles and permissions, if applicable, to ensure that users have access only to the features relevant to their role.
-•	Regular updates and audits of access controls to maintain system integrity.
+### Secure Login Process:
+* The system must provide a secure login mechanism for users to access their accounts.
+* Implementation of strong encryption for user credentials during transmission and storage.
+* Option for two-factor authentication (2FA) to enhance security.
+### Password Management:
+* Users should be able to easily create, reset, and recover passwords.
+* Password strength requirements to ensure the creation of robust passwords.
+* Mechanisms for notifying users of unusual login activities or security breaches.
+### Biometric Authentication (Optional):
+* If feasible, integration of biometric authentication options such as fingerprint scanning or facial recognition for quick and secure access.
+* Ensuring that biometric data, if used, is stored and processed with high security and privacy standards.
+### Session Management:
+* Automatic logout after periods of inactivity for security purposes.
+* User sessions should be securely managed to prevent unauthorized access during active sessions.
+### User Account Verification:
+* Email or phone verification for new accounts to confirm the identity of the user.
+* Regular prompts for users to update or verify their account details.
+### Privacy Settings:
+* Users must have control over their privacy settings, allowing them to manage what information is visible to others or used by the system.
+* Clear and accessible privacy policy and user agreement.
+### Access Control:
+* Differentiation of user roles and permissions, if applicable, to ensure that users have access only to the features relevant to their role.
+* Regular updates and audits of access controls to maintain system integrity.
 ________________________________________
 These user authentication requirements are designed to ensure that the system maintains high standards of security and privacy while being user-friendly and accessible.
 
