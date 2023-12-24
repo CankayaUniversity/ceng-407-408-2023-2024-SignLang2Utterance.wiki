@@ -38,6 +38,13 @@ Emphasis will be placed on making the system as accessible and inclusive as poss
 #  2.	General Description
 
 ## 2.1 Glossary 
+
+| Deaf or Hard of Hearing Individuals      | These users primarily rely on sign language as their mode of communication. They may range from those who were born deaf to those who have experienced hearing loss later in life. The system aims to empower them by facilitating seamless communication with non-sign language users and enhancing their participation in various social, educational, and professional contexts.   |
+| Non-Sign Language Users    | This group includes individuals who interact with deaf or hard of hearing individuals but do not know sign language. They might be family members, friends, colleagues, or service providers. The system is designed to assist them in understanding and communicating effectively with sign language users, thereby promoting inclusive interactions.    |
+| Bora Çınar     | 201911021     |
+| Bartu Aslan   | 202011008    |    
+| Ali Alper Yaman   | 201911070 |  
+
 ### 1.	Deaf or Hard of Hearing Individuals:
 o	These users primarily rely on sign language as their mode of communication. They may range from those who were born deaf to those who have experienced hearing loss later in life. The system aims to empower them by facilitating seamless communication with non-sign language users and enhancing their participation in various social, educational, and professional contexts.
 ### 2.	Non-Sign Language Users:
