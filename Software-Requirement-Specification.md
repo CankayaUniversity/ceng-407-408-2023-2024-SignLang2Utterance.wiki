@@ -2,7 +2,8 @@
 ## 1.1	Purpose 
 
 The primary purpose of the "Sign Language to Speech" project is to develop an innovative and inclusive communication system that translates sign language gestures into spoken language. This initiative aims to bridge the communication gap between individuals who are deaf or hard of hearing and those who do not understand sign language. By leveraging advanced computer vision and machine learning techniques, the project seeks to:
-### 1.	Enable Effective Communication: Provide a real-time translation solution that allows seamless interaction between sign language users and the general public, fostering inclusivity in various social, educational, and professional settings.
+### 1.	Enable Effective Communication: 
+Provide a real-time translation solution that allows seamless interaction between sign language users and the general public, fostering inclusivity in various social, educational, and professional settings.
 ### 2.	Empower Individuals with Hearing Impairments: Enhance the independence and social engagement of deaf and hard-of-hearing individuals by facilitating their communication with a wider audience, beyond those familiar with sign language.
 ### 3.	Innovate Accessibility Technologies: Push the boundaries of accessibility technology by developing a sophisticated system that accurately recognizes, interprets, and translates sign language gestures through a combination of gesture recognition, hand tracking, and speech synthesis techniques.
 ### 4.	Create a User-Friendly Interface: Ensure that the technology is accessible and easy to use for all, including those with hearing impairments, by designing an intuitive user interface that simplifies interaction with the system.
