@@ -31,3 +31,5 @@ Ultimately, the project aspires to create a world where communication barriers f
 | Ali Alper Yaman   | 201911070 |  
 
 ## Advisor
+
+Hayri Sever
