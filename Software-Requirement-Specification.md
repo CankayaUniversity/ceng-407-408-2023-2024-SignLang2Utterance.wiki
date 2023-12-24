@@ -43,12 +43,13 @@ Emphasis will be placed on making the system as accessible and inclusive as poss
 
 Term | Definition
 -- | --
+ Deaf or Hard of Hearing Individuals   | These users primarily rely on sign language as their mode of communication. They may range from those who were born deaf to those who have experienced hearing loss later in life. The system aims to empower them by facilitating seamless communication with non-sign language users and enhancing their participation in various social, educational, and professional contexts.
+RL (Reinforcement Learning) | An area of machine learning where an AI agent learns   to make decisions by performing actions and receiving feedback from the   environment.
+Non-Sign Language Users  | This group includes individuals who interact with deaf or hard of hearing individuals but do not know sign language. They might be family members, friends, colleagues, or service providers. The system is designed to assist them in understanding and communicating effectively with sign language users, thereby promoting inclusive interactions.
+Educational and Professional Institutions | o	Schools, universities, workplaces, and other organizations seeking to create inclusive environments for deaf or hard of hearing individuals fall into this category. These institutions would use the system to facilitate communication, learning, and professional activities, making their spaces more accessible and accommodating.
+Accessibility and Inclusion Advocates | These are individuals or organizations actively working to promote accessibility and inclusion for people with disabilities. They are key in advocating for the adoption of such technologies and may provide valuable feedback on the system’s design and functionality to ensure it meets diverse needs.
+Developers and Researchers | This group includes the technical professionals involved in developing, testing, and refining the system. They require a thorough understanding of both the technological aspects and the user needs. Researchers in this field may also use the system as a study tool to explore further advancements in accessibility technology.
 
-| Deaf or Hard of Hearing Individuals      | These users primarily rely on sign language as their mode of communication. They may range from those who were born deaf to those who have experienced hearing loss later in life. The system aims to empower them by facilitating seamless communication with non-sign language users and enhancing their participation in various social, educational, and professional contexts.   |
-| Non-Sign Language Users    | This group includes individuals who interact with deaf or hard of hearing individuals but do not know sign language. They might be family members, friends, colleagues, or service providers. The system is designed to assist them in understanding and communicating effectively with sign language users, thereby promoting inclusive interactions.    |
-| Bora Çınar     | 201911021     |
-| Bartu Aslan   | 202011008    |    
-| Ali Alper Yaman   | 201911070 |  
 
 <!--EndFragment-->
 
