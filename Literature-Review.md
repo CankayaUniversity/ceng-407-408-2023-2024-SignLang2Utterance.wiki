@@ -103,7 +103,9 @@ Based on the insights gleaned from this review, several recommendations can be m
 
 The "Sign Language to Speech" project holds immense potential for the future, not only in technological advancement but also in its social impact. Future directions should include the exploration of more sophisticated algorithms, the development of hardware optimized for sign language recognition, and the creation of more inclusive and widespread access to this technology. Continued collaboration between technologists, researchers, and the deaf and hard-of-hearing community will be essential in driving these advancements forward.
 
+
 # 6. References
+
 
 [American Sign Language Detection using YOLOv5 and YOLOv8](https://www.researchsquare.com/article/rs-3126918/v1)
 
