@@ -335,7 +335,6 @@ ________________________________________
 
 ### Sign Language to Speech System
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/345c2f13-9680-4029-8d82-6b353b23c3b6)
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/1bd80210-3b71-4f16-844d-0ef784d20470)
 
