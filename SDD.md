@@ -1,1 +1,43 @@
-X
+# 1. Introduction
+## 1.1 Purpose and Scope
+This document delineates the software design for the "Sign Language to Speech" project. The project's primary objective is to develop a system that instantly converts sign language gestures into spoken language for users of sign language and individuals with hearing impairments. The system utilizes camera and sensor technology to track users' hand movements and facial expressions.
+
+## 1.2 Definitions and Abbreviations
+ASL: American Sign Language
+TTS: Text-to-Speech
+ML: Machine Learning
+UI: User Interface
+API: Application Programming Interface
+
+# 2. System Overview
+## 2.1. System Context
+The system is a software platform that detects sign language gestures, translates these into text, and then vocalizes them into spoken language. It follows users' hand gestures and facial expressions using camera and sensor technology.
+
+## 2.2. System Constraints and Assumptions
+Constraints: The system relies on existing camera and sensor technologies and requires high computational capacity for real-time processing.
+Assumptions: It is assumed that users have basic technological skills and the system is designed to utilize standard ASL gestures.
+Detailed Design
+## 3.1. User Interface Design
+The user interface is designed to be intuitive and accessible. The layout of the screen is organized to ensure that users can easily understand and navigate the system. The interface includes high-contrast visuals and large buttons, with voice feedback when necessary.
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/2ffdf10c-bbd8-4f3c-877f-34012442c619)
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/296cb1c6-5ac0-4677-874e-0d287ab13619)
+
+
+## 3.2. Gesture Recognition and Processing
+The system employs advanced machine learning algorithms to recognize and process sign language gestures. This algorithm extensively analyzes hand movements, finger positions, and facial expressions.
+
+## 3.3. Speech Synthesis
+Recognized gestures are converted into natural and understandable spoken language using TTS technology. The system offers options for different languages and accents, catering to a broad user base.
+
+## 3.4. User Session Management and Authentication
+The system includes secure session management and authentication processes, allowing users to manage their personal preferences and settings. This includes username and password verification and optional two-factor authentication.
+
+## 3.5. Database Design
+The database securely and efficiently stores user information, session data, and system logs. It is optimized for high availability and quick query response.
+
+## 3.6. Error Management and Logging
+The system incorporates comprehensive error management and logging systems to effectively handle potential issues. This is crucial for correcting user errors, monitoring system performance, and continual improvement.
+
+This design document serves as a critical roadmap for the successful implementation of the project and provides detailed technical guidance at every stage of the project.
