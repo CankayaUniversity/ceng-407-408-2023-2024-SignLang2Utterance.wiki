@@ -41,3 +41,8 @@ The database securely and efficiently stores user information, session data, and
 The system incorporates comprehensive error management and logging systems to effectively handle potential issues. This is crucial for correcting user errors, monitoring system performance, and continual improvement.
 
 This design document serves as a critical roadmap for the successful implementation of the project and provides detailed technical guidance at every stage of the project.
+
+
+## SDD Diagrams
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/fa06bbbf-c2a8-49bb-98ee-e401cfd498fb)
