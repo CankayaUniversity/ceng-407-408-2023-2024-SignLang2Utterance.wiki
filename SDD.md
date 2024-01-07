@@ -51,3 +51,6 @@ This design document serves as a critical roadmap for the successful implementat
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/0fb52189-9a9f-4e7a-9fae-036cf4a0e2a4)
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/1503b7d9-cffd-4aa3-ae43-8a38ccc359cb)
+
+
