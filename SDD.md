@@ -53,4 +53,40 @@ This design document serves as a critical roadmap for the successful implementat
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/1503b7d9-cffd-4aa3-ae43-8a38ccc359cb)
 
+## 4. Performance and Scalability
+
+## 4.1. System Performance
+
+Data Processing Speed: The system should process sign language gestures in real-time and minimize delays in converting them into speech.
+System Stability: The system should maintain stability even with high user numbers or data throughput.
+Resource Utilization: Efficient use of system resources (CPU, memory, storage) and optimizing performance under heavy loads.
+Response Time: The user interface should be responsive, quickly reacting to user inputs and changes within the system.
+
+## 4.2. Scalability Strategies
+
+Horizontal Scalability: The system should be able to scale by adding more servers or services to meet increasing demand.
+Microservices Architecture for Services Management: Organizing system components as independent microservices facilitates scaling specific components as needed.
+Dynamic Resource Management: Automatic resource allocation and scaling based on traffic load optimize system performance.
+Database Optimization: Continuously monitoring database performance and adjusting query optimizations and database configurations is crucial.
+
+## 5. Security Design
+
+## 5.1. Security Protocols
+
+Data Encryption: Encrypt user data and sensitive information both in transit and at rest.
+Network Security: Protect data communication using secure network protocols (e.g., SSL/TLS).
+Intrusion Detection and Prevention: Continuous security monitoring, regular security updates, and measures against potential security breaches.
+
+## 5.2. User Data Protection
+
+Privacy Policy: Provide a transparent privacy policy on how users' personal data is used and protected.
+Data Access Control: Allow access to user data only for authorized personnel, preventing unnecessary data access.
+Data Retention and Disposal Policies: Retain data for the necessary period and securely dispose of it once its useful life is over.
+
+## 5.3. Access Controls
+
+Authentication and Authorization: Implement strong authentication mechanisms (e.g., two-factor authentication) and allow users access only to information they are authorized for.
+Role-Based Access Control (RBAC): Assign customized access rights to users based on their roles.
+Audit Logs and Monitoring: Record critical system activities and regularly review them to detect suspicious or unauthorized activities.
+
 
