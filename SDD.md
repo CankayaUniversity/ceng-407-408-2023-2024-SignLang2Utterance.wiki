@@ -46,3 +46,8 @@ This design document serves as a critical roadmap for the successful implementat
 ## SDD Diagrams
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/fa06bbbf-c2a8-49bb-98ee-e401cfd498fb)
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/c557f1b0-f27f-4e1d-b690-62fd80c701e9)
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/assets/86784517/0fb52189-9a9f-4e7a-9fae-036cf4a0e2a4)
+
