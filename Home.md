@@ -26,6 +26,8 @@ Ultimately, the project aspires to create a world where communication barriers f
 
 [SDD](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/SDD)
 
+[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/blob/main/CENG407%20PROJECT_REPORT.pdf)
+
 [Project Website](https://signlang2utterance.my.canva.site/main)
 
 ## Team Members
