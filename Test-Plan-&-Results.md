@@ -87,7 +87,6 @@ Ensuring legal compliance with regulations such as GDPR or HIPAA may require spe
 1. CENG\_408\_Group20\_SRS, December 26, 2023. Available: [https://github.com/CankayaUniversity/ceng-407-408-2023-2024- SignLang2Utterance/wiki/Software-Requirement-Specification ](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/Software-Requirement-Specification)
 1. CENG\_408\_Group20\_SDD, January 7, 2024. Available: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/SDD  
 
-3
 
 6. **TEST<a name="_page5_x40.00_y56.44"></a> DESIGN SPECIFICATIONS** 
 1. **Graphical User Interface (GUI)** 
