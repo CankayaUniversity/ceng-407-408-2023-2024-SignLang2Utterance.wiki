@@ -84,7 +84,7 @@ Ensuring legal compliance with regulations such as GDPR or HIPAA may require spe
 - 99% of the test cases passed 
 - All High and Medium Priority test cases passed  
 
-6. **TEST<a name="_page5_x40.00_y56.44"></a> DESIGN SPECIFICATIONS** 
+6. ## **TEST<a name="_page5_x40.00_y56.44"></a> DESIGN SPECIFICATIONS** 
 1. **Graphical User Interface (GUI)** 
 
 <a name="_page5_x40.00_y131.44"></a>**6.1.1 Subfeatures to be tested** 
