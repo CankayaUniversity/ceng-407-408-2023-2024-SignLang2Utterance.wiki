@@ -325,4 +325,3 @@ Verify that the model performs efficiently without causing significant delays in
 |MLM.ACC.01 |Pass  |High |Machine learning model achieved target accuracy. |
 |MLM.PERF.01 |Pass |High |Model performed efficiently without delays. |
 
-11
