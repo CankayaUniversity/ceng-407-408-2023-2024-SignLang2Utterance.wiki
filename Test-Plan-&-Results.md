@@ -1,4 +1,4 @@
-1. **INTRODUCTION<a name="_page2_x40.00_y42.92"></a>** 
+# 1. **INTRODUCTION<a name="_page2_x40.00_y42.92"></a>** 
 1. **Version<a name="_page2_x40.00_y75.92"></a> Control** 
 
 
@@ -7,15 +7,15 @@
 | - | - | - |
 |1\.0 |First Version |May 28, 2024 |
 
-2. **Overview<a name="_page2_x40.00_y146.92"></a>** 
+# 1.2 **Overview<a name="_page2_x40.00_y146.92"></a>** 
 
 The Sign Language to Speech project aims to develop a system that translates sign language gestures into spoken words using machine learning and computer vision techniques. This test plan outlines the testing strategy for verifying the functionalities of the system. 
 
-3. **Scope<a name="_page2_x40.00_y219.92"></a>** 
+# 1.3 **Scope<a name="_page2_x40.00_y219.92"></a>** 
 
 This document covers the test plan for the Sign Language to Speech system, including test design specifications and detailed test cases to ensure the system meets the specified requirements.  
 
-4. **Terminology<a name="_page2_x40.00_y291.92"></a>** 
+# 1.4 **Terminology<a name="_page2_x40.00_y291.92"></a>** 
 
 
 
@@ -26,7 +26,7 @@ This document covers the test plan for the Sign Language to Speech system, inclu
 |CV |Computer Vision |
 |ASL |American Sign Language |
 
-2. **FEATURES<a name="_page2_x40.00_y556.92"></a> TO BE TESTED** 
+# 2. **FEATURES<a name="_page2_x40.00_y556.92"></a> TO BE TESTED** 
 1. **Graphical User Interface (GUI)** 
 
 Graphical User Interface (The GUI components to be tested include: 
@@ -47,7 +47,7 @@ Testing the conversion of recognized sign language gestures into spoken words us
 
 Testing the performance and accuracy of the machine learning model in recognizing different signs. 
 
-3. **FEATURES<a name="_page3_x40.00_y248.92"></a> NOT TO BE TESTED** 
+# 3. **FEATURES<a name="_page3_x40.00_y248.92"></a> NOT TO BE TESTED** 
 1. **Third-Party Integrations:**  
 
 If the system relies on third-party APIs or services, testing their functionality is often not within the scope of the project. This is because the third-party providers are responsible for ensuring the reliability and functionality of their services. 
@@ -76,7 +76,7 @@ While user training and documentation are essential for the system's successful 
 
 Ensuring legal compliance with regulations such as GDPR or HIPAA may require specialized audits or assessments that go beyond the scope of traditional software testing. 
 
-4. **ITEM<a name="_page4_x40.00_y142.92"></a> PASS/FAIL CRITERIA** 
+# 4. **ITEM<a name="_page4_x40.00_y142.92"></a> PASS/FAIL CRITERIA** 
 
 <a name="_page4_x40.00_y176.92"></a>**4.1  Exit Criteria** 
 
@@ -84,16 +84,16 @@ Ensuring legal compliance with regulations such as GDPR or HIPAA may require spe
 - 99% of the test cases passed 
 - All High and Medium Priority test cases passed  
 
-6. ## **TEST<a name="_page5_x40.00_y56.44"></a> DESIGN SPECIFICATIONS** 
+# 6. **TEST<a name="_page5_x40.00_y56.44"></a> DESIGN SPECIFICATIONS** 
 1. **Graphical User Interface (GUI)** 
 
 <a name="_page5_x40.00_y131.44"></a>**6.1.1 Subfeatures to be tested** 
 
-1. **Main Menu (GUI.MAIN\_MENU)** 
+## 1. **Main Menu (GUI.MAIN\_MENU)** 
 
 Verify that the main menu displays correctly and allows navigation to other parts of the application. 
 
-2. **Settings Panel (GUI.SETTINGS)** 
+## 2. **Settings Panel (GUI.SETTINGS)** 
 
 Verify that the settings panel allows the user to adjust preferences such as volume and display settings. 
 
@@ -101,23 +101,23 @@ Verify that the settings panel allows the user to adjust preferences such as vol
 
 Verify that the real-time translation interface displays detected signs and converts them to speech correctly. 
 
-2. **Sign Language Detection** 
+## 2. **Sign Language Detection** 
 
 **6.2.1 Subfeatures to be tested** 
 
-1. **Hand Gesture Recognition (SLD.HGR)** 
+## 1. **Hand Gesture Recognition (SLD.HGR)** 
 
 Verify that the system accurately recognizes various hand gestures used in ASL. 
 
-2. **Real-time Detection (SLD.RTD)**  
+## 2. **Real-time Detection (SLD.RTD)**  
 
 Verify that the system detects hand gestures in real-time without significant lag. 
 
-3. **Speech Synthesis (SS)** 
+## 3. **Speech Synthesis (SS)** 
 
-**6.3.1 Subfeatures to be tested** 
+# **6.3.1 Subfeatures to be tested** 
 
-6\.3.1.1  **Text-to-Speech Conversion (SS.TTS)** 
+## 6\.3.1.1  **Text-to-Speech Conversion (SS.TTS)** 
 
 Verify that the system correctly converts recognized gestures to spoken words using TTS. 
 
@@ -127,11 +127,11 @@ Verify that the system correctly converts recognized gestures to spoken words us
 
 Verify that the machine learning model achieves the target accuracy for gesture recognition. 
 
-2. **Model Performance (MLM.PERF)** 
+## 2. **Model Performance (MLM.PERF)** 
 
 Verify that the model performs efficiently without causing significant delays in recognition. 
 
-2. **Test<a name="_page7_x40.00_y170.44"></a> Cases** 
+# 2. **Test<a name="_page7_x40.00_y170.44"></a> Cases** 
 
 
 
@@ -145,9 +145,9 @@ Verify that the model performs efficiently without causing significant delays in
 |MLM.ACC .01 |6\.1 |H |Verify that the machine learning model achieves the target accuracy for gesture recognition. |
 |MLM.PER F.01 |6\.2 |H |Verify that the model performs efficiently without causing significant delays in recognition. |
 
-7. **Detailed<a name="_page8_x40.00_y56.44"></a> Test Cases** 
-1. **Graphical User Interface (GUI)** 
-1. **Main Menu (GUI.MAIN\_MENU)** 
+# 7. **Detailed<a name="_page8_x40.00_y56.44"></a> Test Cases** 
+7.1 **Graphical User Interface (GUI)** 
+## 7.1.1 **Main Menu (GUI.MAIN\_MENU)** 
 
 **TC\_ID:** GUI.MAIN\_MENU.01 
 
@@ -170,7 +170,7 @@ Verify that the model performs efficiently without causing significant delays in
 
 **Cleanup:** Close the application. 
 
-2. **Settings Panel (GUI.SETTINGS)** 
+## 7.1.2 **Settings Panel (GUI.SETTINGS)** 
 
 **TC\_ID:** GUI.SETTINGS.01 
 
@@ -193,8 +193,8 @@ Verify that the model performs efficiently without causing significant delays in
 
 **Cleanup:** Reset settings to default if necessary. 
 
-2. **Sign Language Detection (SLD)** 
-1. **Hand Gesture Recognition (SLD.HGR)** 
+## 7.2 **Sign Language Detection (SLD)** 
+7.2.1 **Hand Gesture Recognition (SLD.HGR)** 
 
 **TC\_ID:** SLD.HGR.01 
 
@@ -216,7 +216,7 @@ Verify that the model performs efficiently without causing significant delays in
 
 **Cleanup:** Turn off the camera and close the application. 
 
-2. **Real-time Detection (SLD.RTD)** 
+## 7.2.2 **Real-time Detection (SLD.RTD)** 
 
 **TC\_ID:** SLD.RTD.01 
 
@@ -236,7 +236,7 @@ Verify that the model performs efficiently without causing significant delays in
 
 **Cleanup:** Turn off the camera and close the application. 
 
-3. **Speech Synthesis (SS)** 
+## 7.3 **Speech Synthesis (SS)** 
 
 **7.3.1 Text-to-Speech Conversion (SS.TTS)** 
 
@@ -260,8 +260,9 @@ Verify that the model performs efficiently without causing significant delays in
 
 **Cleanup:** Close the application. 
 
-4. **Machine Learning Model (MLM)** 
-1. **Model Accuracy (MLM.ACC)** 
+## 7.4 **Machine Learning Model (MLM)**
+ 
+7.4.1 **Model Accuracy (MLM.ACC)** 
 
 **TC\_ID:** MLM.ACC.01 
 
@@ -283,7 +284,7 @@ Verify that the model performs efficiently without causing significant delays in
 
 **Cleanup:** Close the application. 
 
-2. **Model Performance (MLM.PERF)** 
+7.4.2 **Model Performance (MLM.PERF)** 
 
 **TC\_ID:** MLM.PERF.01 
 
@@ -305,7 +306,7 @@ Verify that the model performs efficiently without causing significant delays in
 
 **Cleanup:** Close the application. 
 
-**8.  Test Results** 
+# **8.  Test Results** 
 
 
 
@@ -319,6 +320,6 @@ Verify that the model performs efficiently without causing significant delays in
 |MLM.ACC.01 |Pass  |High |Machine learning model achieved target accuracy. |
 |MLM.PERF.01 |Pass |High |Model performed efficiently without delays. |
 
-5. **REFERENCES<a name="_page4_x40.00_y261.92"></a>** 
+# 5. **REFERENCES<a name="_page4_x40.00_y261.92"></a>** 
 1. CENG\_408\_Group20\_SRS, December 26, 2023. Available: [https://github.com/CankayaUniversity/ceng-407-408-2023-2024- SignLang2Utterance/wiki/Software-Requirement-Specification ](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/Software-Requirement-Specification)
 1. CENG\_408\_Group20\_SDD, January 7, 2024. Available: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/SDD 
