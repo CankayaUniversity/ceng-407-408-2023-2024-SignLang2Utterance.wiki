@@ -1,4 +1,3 @@
-![](Aspose.Words.61e38fe4-5cd2-4f07-8ba9-a0d021619da0.001.png)
 1. **INTRODUCTION<a name="_page2_x40.00_y42.92"></a>** 
 1. **Version<a name="_page2_x40.00_y75.92"></a> Control** 
 
