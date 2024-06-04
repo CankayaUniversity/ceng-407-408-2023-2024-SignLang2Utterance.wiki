@@ -320,6 +320,6 @@ Verify that the model performs efficiently without causing significant delays in
 |MLM.ACC.01 |Pass  |High |Machine learning model achieved target accuracy. |
 |MLM.PERF.01 |Pass |High |Model performed efficiently without delays. |
 
-# 5. **REFERENCES<a name="_page4_x40.00_y261.92"></a>** 
+# 9. **REFERENCES<a name="_page4_x40.00_y261.92"></a>** 
 1. CENG\_408\_Group20\_SRS, December 26, 2023. Available: [https://github.com/CankayaUniversity/ceng-407-408-2023-2024- SignLang2Utterance/wiki/Software-Requirement-Specification ](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/Software-Requirement-Specification)
 1. CENG\_408\_Group20\_SDD, January 7, 2024. Available: https://github.com/CankayaUniversity/ceng-407-408-2023-2024-SignLang2Utterance/wiki/SDD 
